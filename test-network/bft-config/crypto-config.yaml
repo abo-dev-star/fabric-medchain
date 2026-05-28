@@ -1,0 +1,33 @@
+---
+# ---------------------------------------------------------------------------
+# Konfigurasi Sertifikat untuk Node Orderer
+# ---------------------------------------------------------------------------
+OrdererOrgs:
+  - Name: Orderer
+    Domain: example.com
+    EnableNodeOUs: true
+    Specs:
+      - Hostname: orderer
+        SANS:
+          - localhost
+          - 127.0.0.1
+
+# ---------------------------------------------------------------------------
+# Konfigurasi Sertifikat untuk Node Peer (Pharma & Hospital)
+# ---------------------------------------------------------------------------
+PeerOrgs:
+  - Name: PharmaOrg
+    Domain: pharma.example.com
+    EnableNodeOUs: true
+    Template:
+      Count: 2 # Membuat peer0 dan peer1 untuk Farmasi
+    Users:
+      Count: 1 # Membuat 1 Admin User selain default user
+
+  - Name: HospitalOrg
+    Domain: hospital.example.com
+    EnableNodeOUs: true
+    Template:
+      Count: 2 # Membuat peer0 (RS A) dan peer1 (RS B) untuk Konsorsium Rumah Sakit
+    Users:
+      Count: 1
