@@ -1,0 +1,13 @@
+{
+  "name": "medchain-frontend",
+  "version": "1.0.0",
+  "description": "Aplikasi frontend modern untuk Medical Supply Chain Management yang terintegrasi dengan **Hyperledger Fabric Blockchain**. Dibangun dengan **Bootstrap 5** dan **Font Awesome 6** untuk UI yang responsif dan modern.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
