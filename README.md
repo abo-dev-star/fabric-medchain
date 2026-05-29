@@ -1403,13 +1403,3 @@ Lihat [CHANGELOG.md](./CHANGELOG.md) untuk history lengkap.
 - Semua contributors yang membantu project ini
 
 ---
-
-<div align="center">
-
-### ⭐ Jika project ini membantu, silakan berikan bintang! ⭐
-
-**Made with ❤️ for Medical Supply Chain Innovation**
-
-[Back to Top](#-fabric-medchain-medical-supply-chain-with-hyperledger-fabric)
-
-</div>
